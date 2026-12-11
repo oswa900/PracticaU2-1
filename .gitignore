@@ -1,0 +1,6 @@
+# IDE de JetBrains (configuración local de cada quien)
+.idea/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
